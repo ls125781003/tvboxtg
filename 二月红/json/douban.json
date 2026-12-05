@@ -773,16 +773,16 @@
       "name": "榜单",
       "value": [
         {
-          "n": "实时热门电影",
-          "v": "movie_real_time_hotest"
+          "n": "豆瓣电影Top250",
+          "v": "movie_top250"
         },
         {
           "n": "一周口碑电影榜",
           "v": "movie_weekly_best"
         },
         {
-          "n": "豆瓣电影Top250",
-          "v": "movie_top250"
+          "n": "实时热门电影",
+          "v": "movie_real_time_hotest"
         }
       ]
     }
